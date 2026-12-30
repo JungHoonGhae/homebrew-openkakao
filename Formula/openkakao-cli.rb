@@ -1,16 +1,16 @@
 class OpenkakaoCli < Formula
   desc "Unofficial KakaoTalk CLI for macOS"
   homepage "https://github.com/JungHoonGhae/openkakao-cli"
-  version "1.19.7"
+  version "1.20.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/JungHoonGhae/openkakao-cli/releases/download/v1.19.7/openkakao-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "e14d803b384d7d66d3f949f6d9be438c1f670030e6780b10f3de3c5ed11f02d2"
+      url "https://github.com/JungHoonGhae/openkakao-cli/releases/download/v1.20.0/openkakao-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "7a3d386168d28247ba4090cc391933495d0643023c9eade52b187c99a5ff7a9a"
     else
-      url "https://github.com/JungHoonGhae/openkakao-cli/releases/download/v1.19.7/openkakao-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "aa20d48d3354c3a916939d85f7568c00e65195580573d9e7868055ec487f0621"
+      url "https://github.com/JungHoonGhae/openkakao-cli/releases/download/v1.20.0/openkakao-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "0a3f0a22fb0cf835b0d47ed9855ce61f17ee4965aa85b3a844f389f7d131efe5"
     end
   end
 
